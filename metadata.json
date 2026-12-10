@@ -1,0 +1,6 @@
+{
+  "name": "Rubi Pasteles & Cupcakes — Catálogo de Sabores",
+  "description": "Fotografías de empaque ajustadas al sabor real de cada torta artesanal de Rubi Pasteles & Cupcakes, con comparador interactivo antes y después y descarga directa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
